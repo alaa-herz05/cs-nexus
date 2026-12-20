@@ -1,4 +1,4 @@
-const CACHE = 'cs-nexus-v4';
+const CACHE = 'cs-nexus-v5';
 const ASSETS = ['./', './index.html', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
